@@ -1,0 +1,1 @@
+Want to help in the development of Altarborn ? Here's how to do it !
