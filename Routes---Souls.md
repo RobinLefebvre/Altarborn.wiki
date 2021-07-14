@@ -4,6 +4,13 @@ The base path for these routes is `/souls/`.
 
 
 ***
+
+| Route  | Request Type |  Expected Input (param/body) | Expected Output | 
+| ------------- | ------------- |----|----|
+| Content Cell  | Content Cell  |    |
+| Content Cell  | Content Cell  |    |
+
+
 `/souls/create` - POST request
 
 `/souls/delete` - POST request
