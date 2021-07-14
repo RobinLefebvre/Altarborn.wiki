@@ -5,7 +5,7 @@ The base path for these routes is `/souls/`.
 
 ***
 
-| Route  | Request Type |  Expected Input (param/body) | Expected Output | 
+| Route  | Type |  Expected Input (param/body) | Expected Output | 
 | ------------- | ------------- |----|----|
 | `/souls/create`  | POST | body : { name : String, pass : String } | {Object} created Soul | 
 | `/souls/delete`  | POST | null | null |
