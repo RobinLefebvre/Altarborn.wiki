@@ -7,20 +7,10 @@ The base path for these routes is `/souls/`.
 
 | Route  | Request Type |  Expected Input (param/body) | Expected Output | 
 | ------------- | ------------- |----|----|
-| Content Cell  | Content Cell  |    |
-| Content Cell  | Content Cell  |    |
-
-
-`/souls/create` - POST request
-
-`/souls/delete` - POST request
-
-`/souls/login` - POST request
-
-`/souls/logout` - POST request
-
-`/souls/get` - GET request
-
-`/souls/all` - GET request
-
-`/souls/updateRelationship` - POST request
+| `/souls/create`  | POST | body : { name : String, pass : String } | {Object} created Soul | 
+| `/souls/delete`  | POST | null | null |
+| `/souls/login`  | POST | body : { name : String, pass : String } | {Object} Cookie & Soul data |
+| `/souls/logout`  | POST | null | null |
+| `/souls/get`  | GET | param : name : String | {Object} Queried Soul |
+| `/souls/all`  | GET | null | {Array} List of Souls |
+| `/souls/updateRelationship`  | POST | body : { action: String, name: String } | {Object} Updated Soul |
